@@ -1,0 +1,67 @@
+.rating {
+  align-self: flex-start;
+  justify-content: flex-start;
+  color: #17644e;
+  font-size: 13px;
+  min-height: 36px;
+  padding: 0 2px;
+  gap: 5px;
+  margin-bottom: 6px;
+}
+.rating svg {
+  width: 16px;
+  height: 16px;
+}
+.feedback .score,
+.feedback .stars,
+.feedback .tags {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.feedback .score {
+  background: #f5f4e5;
+  border-radius: 14px;
+  padding: 16px;
+  gap: 10px;
+}
+.feedback .stars button {
+  padding: 6px;
+}
+.feedback .stars svg {
+  width: 30px;
+  height: 30px;
+}
+.feedback .tags button {
+  border: 1px solid var(--line);
+  font-size: 13px;
+  min-height: 36px;
+}
+.feedback [aria-pressed="true"] {
+  background: #e2f3e9;
+}
+.feedback textarea {
+  font: inherit;
+  width: 100%;
+  resize: vertical;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin: 14px 0 4px;
+  padding: 10px;
+}
+.feedback section {
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+  padding: 16px 0 0;
+}
+.feedback section small {
+  margin-top: 6px;
+}
+.feedback section p {
+  white-space: pre-wrap;
+}
+.feedback [role="status"] {
+  color: #10664e;
+  font-weight: 700;
+}

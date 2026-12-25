@@ -1,0 +1,275 @@
+.merchant .top {
+  justify-content: space-between;
+  gap: 12px;
+}
+.merchant .top a:last-child {
+  font-size: 16px;
+  letter-spacing: 0;
+}
+.merchant select,
+.merchant input {
+  padding: 12px;
+  min-width: 0;
+}
+.merchant .top select {
+  margin-left: auto;
+  font-weight: 700;
+}
+.access {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 850px;
+  margin: 9vh auto;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  overflow: hidden;
+}
+.access section,
+.access form {
+  padding: clamp(24px, 4vw, 48px);
+}
+.access section {
+  background: #144d40;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.access section svg {
+  width: 50px;
+  height: 50px;
+  color: #ffda68;
+}
+.access h1 {
+  font-size: clamp(32px, 4vw, 49px);
+}
+.access p {
+  line-height: 1.6;
+}
+.access small {
+  margin-top: 18px;
+}
+.board {
+  padding: 8px 0 90px;
+}
+.board nav {
+  margin: 18px 0 26px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 20px;
+}
+.board nav button {
+  flex: 1;
+  max-width: 180px;
+}
+.board p {
+  margin: 18px 0;
+}
+.board [role="status"] {
+  color: var(--green);
+  font-weight: 700;
+}
+.board .filters,
+.board .actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+.filters small {
+  margin-left: auto;
+}
+.board .filters button {
+  text-transform: capitalize;
+  font-size: 14px;
+}
+.filters [aria-pressed="true"],
+.listing button {
+  background: #e2f2e9;
+  color: #12523e;
+}
+.tickets,
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(325px, 100%), 1fr));
+  gap: 16px;
+}
+.board article {
+  padding: 20px;
+}
+.tickets article > .row:first-child {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+.badge {
+  background: #ffe8aa;
+  border-radius: 20px;
+  font-size: 14px;
+  padding: 5px 13px;
+  text-transform: capitalize;
+  font-weight: 700;
+}
+.accepted {
+  background: #dceaff;
+}
+.ready,
+.collected {
+  background: #cbf1d7;
+}
+.cancelled {
+  background: #f4dfda;
+}
+.board .food {
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--line);
+}
+.bill {
+  padding-top: 12px;
+}
+.board details {
+  margin: 16px 0;
+  font-size: 14px;
+}
+.board summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.board details small {
+  margin: 8px 0;
+  text-transform: capitalize;
+}
+.board article .actions {
+  margin: auto 0 0;
+}
+.actions button.primary {
+  flex: 1;
+}
+.danger {
+  color: #a33d21;
+}
+.listing,
+.day {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  background: white;
+}
+.day {
+  grid-template-columns: 105px 1fr auto;
+  font-size: 14px;
+}
+.day div,
+.day i {
+  display: block;
+  height: 12px;
+  border-radius: 8px;
+  background: #ebf1ed;
+}
+.day i {
+  background: #2e886d;
+}
+.metrics {
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+.metrics strong {
+  font-size: clamp(17px, 2vw, 26px);
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+.metrics article:first-child {
+  background: #144d40;
+  color: white;
+}
+.metrics article:first-child small {
+  color: #dfefe9;
+}
+.merchant dialog select {
+  display: block;
+  width: 100%;
+  margin: 10px 0 20px;
+}
+@media (max-width: 780px) {
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .metrics article:first-child {
+    grid-column: span 2;
+  }
+  .merchant .top button span {
+    display: none;
+  }
+  .merchant .top button {
+    padding: 2px;
+  }
+  .merchant .top select {
+    padding: 10px 3px;
+    font-size: 13px;
+  }
+  .merchant .top {
+    gap: 6px;
+  }
+  .board nav {
+    margin: 10px 0;
+    padding: 10px 0;
+    gap: 4px;
+  }
+  .board nav button {
+    padding: 0 6px;
+    font-size: 13px;
+    gap: 5px;
+  }
+  .board .filters button {
+    padding: 0 8px;
+  }
+  .filters small {
+    margin: 0;
+    width: 100%;
+  }
+  .listing {
+    font-size: 14px;
+    grid-template-columns: minmax(0, 1.6fr) auto auto auto;
+    gap: 9px;
+    padding: 10px 5px;
+  }
+  .listing button {
+    padding: 0 9px;
+  }
+  .board .filters input {
+    flex: 1;
+  }
+  .access {
+    grid-template-columns: 1fr;
+    margin: 24px auto;
+  }
+  .access section svg {
+    display: none;
+  }
+  .access h1 {
+    margin: 0 0 10px;
+  }
+  .access br {
+    display: none;
+  }
+  .access br:after {
+    content: " ";
+  }
+  .access h1 {
+    font-size: 26px;
+  }
+  .board h2 {
+    font-size: 22px;
+  }
+}
+@media (max-width: 370px) {
+  .board nav svg {
+    display: none;
+  }
+  .merchant .top a:last-child {
+    font-size: 14px;
+  }
+}

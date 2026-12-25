@@ -1,0 +1,14 @@
+{
+  "name": "queryquest-student",
+  "private": true,
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "lucide-react": "0.577.0",
+    "@fontsource-variable/dm-sans": "5.2.8",
+    "vite": "7.3.1"
+  }
+}

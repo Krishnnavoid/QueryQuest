@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: queryquest-pilot
+    runtime: docker
+    branch: queryquest-render
+    plan: free
+    region: singapore
+    healthCheckPath: /live
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: PILOT_CODE
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: REDIS_URL
+        sync: false
